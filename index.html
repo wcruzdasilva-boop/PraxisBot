@@ -1,0 +1,514 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>PraxisBot — Diário Eletrônico do SIAEP rápido e visual | Promoção 30 Dias Grátis</title>
+  <meta
+    name="description"
+    content="PraxisBot é o aplicativo feito para professores da Rede Estadual do Maranhão (SEDUC-MA) organizarem chamadas, aulas, avaliações e notas no SIAEP — no computador e no Tablet. Promoção de Fim de Ano: 30 dias grátis de 02/12 a 31/12/2026!"
+  />
+  <meta name="theme-color" content="#16263f" />
+
+  <!-- Open Graph / WhatsApp / Instagram preview -->
+  <meta property="og:type" content="website" />
+  <meta property="og:locale" content="pt_BR" />
+  <meta property="og:url" content="https://wcruzdasilva-boop.github.io/PraxisBot/" />
+  <meta property="og:title" content="PraxisBot — 30 Dias Grátis de 02/12 a 31/12/2026" />
+  <meta
+    property="og:description"
+    content="Feito para professores da Rede Estadual do Maranhão (SEDUC-MA · SIAEP). Chamadas, Aulas, Avaliações e Notas no novo Editor Visual + App Tablet offline."
+  />
+  <meta property="og:image" content="https://wcruzdasilva-boop.github.io/PraxisBot/assets/promo-fim-de-ano-2026.jpg" />
+  <meta property="og:image:width" content="1024" />
+  <meta property="og:image:height" content="1024" />
+  <meta name="twitter:card" content="summary_large_image" />
+
+  <link rel="icon" type="image/png" href="./assets/icon.png" />
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <!-- Faixa superior automática da Promoção de Fim de Ano (02/12 a 31/12/2026) -->
+  <div class="promo-ribbon" id="promo-ribbon" hidden>
+    <div class="container promo-ribbon-inner">
+      <span class="promo-ribbon-pill">★ PROMOÇÃO DE FIM DE ANO</span>
+      <span id="promo-ribbon-text">
+        <strong>30 dias grátis</strong> de 02/12 a 31/12/2026 — todas as funções liberadas (exceto IA)!
+      </span>
+      <a href="#promocao" class="promo-ribbon-link">Ver detalhes →</a>
+    </div>
+  </div>
+
+  <!-- Navegação -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#topo" class="brand">
+        <img src="./assets/icon.png" alt="Mascote PraxisBot" width="40" height="40" />
+        <div>
+          <strong>PraxisBot</strong>
+          <span>SIAEP · Rede Estadual do Maranhão</span>
+        </div>
+      </a>
+      <nav class="main-nav" aria-label="Navegação principal">
+        <a href="#publico">Para quem é</a>
+        <a href="#video">Vídeo</a>
+        <a href="#recursos">Recursos</a>
+        <a href="#promocao">Promoção</a>
+        <a href="#instalar">Instalar</a>
+      </nav>
+      <a
+        href="https://github.com/wcruzdasilva-boop/PraxisBot-Downloads/releases/download/v0.9.7/PraxisBot-Setup-0.9.7.exe"
+        class="btn btn-primary btn-sm js-download-exe"
+      >
+        Baixar grátis
+      </a>
+    </div>
+  </header>
+
+  <main id="topo">
+    <!-- Hero -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <div class="eyebrow-pill">
+            FEITO PARA PROFESSORES DA REDE ESTADUAL DO MARANHÃO (SEDUC-MA)
+          </div>
+          <h1>
+            Chega de perder horas fechando o <span class="text-gold">SIAEP</span>.
+          </h1>
+          <p class="hero-lead">
+            O <strong>PraxisBot</strong> transforma o Diário Eletrônico em uma rotina leve, visual e organizada.
+            Prepare <strong>Chamadas, Aulas, Avaliações e Notas</strong> fora do sistema — no computador Windows ou
+            no <strong>PraxisBot Tablet</strong> direto da sala de aula — e envie tudo com poucos cliques e conferência prévia.
+          </p>
+
+          <div class="hero-cta-box">
+            <div class="hero-actions">
+              <a
+                href="https://github.com/wcruzdasilva-boop/PraxisBot-Downloads/releases/download/v0.9.7/PraxisBot-Setup-0.9.7.exe"
+                class="btn btn-primary btn-lg js-download-exe"
+                id="hero-download-btn"
+              >
+                ⬇ Baixar PraxisBot para Windows
+                <small class="btn-meta js-version-label">v0.9.7 · Windows 10/11</small>
+              </a>
+              <a href="#video" class="btn btn-outline-light btn-lg">
+                ▶ Assistir apresentação (25s)
+              </a>
+            </div>
+
+            <!-- Facilita a vida de quem clicou pelo Instagram no celular -->
+            <div class="mobile-pc-helper" id="mobile-pc-helper">
+              <div class="mobile-pc-copy">
+                <strong>Está no celular?</strong> O instalador principal roda no Windows — mande o link para o seu computador em 1 toque:
+              </div>
+              <div class="mobile-pc-actions">
+                <a
+                  href="#"
+                  target="_blank"
+                  rel="noopener"
+                  class="btn btn-whatsapp btn-sm"
+                  id="share-whatsapp-btn"
+                >
+                  Enviar no WhatsApp
+                </a>
+                <button type="button" class="btn btn-ghost-light btn-sm" id="copy-link-btn">
+                  Copiar link do site
+                </button>
+                <a
+                  href="https://wcruzdasilva-boop.github.io/PraxisBot-Tablet/"
+                  target="_blank"
+                  rel="noopener"
+                  class="btn btn-ghost-light btn-sm"
+                >
+                  Abrir App Tablet
+                </a>
+              </div>
+            </div>
+
+            <p class="hero-trust">
+              ✓ Instalação rápida sem senha de administrador &nbsp;·&nbsp; ✓ Nunca automatiza login nem mexe no reCAPTCHA &nbsp;·&nbsp; ✓ Seus dados ficam no seu computador
+            </p>
+          </div>
+        </div>
+
+        <div class="hero-visual">
+          <figure class="promo-art-frame">
+            <img
+              src="./assets/promo-fim-de-ano-2026.jpg"
+              alt="Arte promocional PraxisBot — Promoção de Fim de Ano: 30 dias grátis de 02/12 a 31/12/2026"
+              width="1024"
+              height="1024"
+            />
+            <figcaption id="hero-art-caption">
+              <strong>Promoção de Fim de Ano ativa:</strong> baixe e cadastre-se até 31/12/2026 para usar grátis sem limites*.
+            </figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- Público-alvo -->
+    <section class="section section-light" id="publico">
+      <div class="container">
+        <div class="section-head">
+          <p class="eyebrow">PÚBLICO-ALVO</p>
+          <h2>Pensado sob medida para a rotina docente do Maranhão</h2>
+          <p>
+            Cada tela, disciplina, feriado estadual e fluxo do PraxisBot foi construído para quem utiliza diariamente o
+            <strong>SIAEP (Diário Eletrônico da SEDUC-MA)</strong>.
+          </p>
+        </div>
+
+        <div class="cards-grid cards-3">
+          <article class="card">
+            <span class="card-icon">🏫</span>
+            <h3>Professores da Rede Estadual do MA</h3>
+            <p>
+              Atende docentes do <strong>Ensino Médio, IEMAs, Educação Integral e EJA</strong> que gerenciam múltiplas
+              turmas, itinerários formativos, eletivas e aprofundamentos no SIAEP.
+            </p>
+          </article>
+          <article class="card">
+            <span class="card-icon">⏱️</span>
+            <h3>Quem quer eliminar trabalho repetitivo</h3>
+            <p>
+              Ideal para quem perde horas lançando frequências aluno por aluno, copiando planos de aula ou enfrentando
+              lentidão do portal no fechamento de cada bimestre.
+            </p>
+          </article>
+          <article class="card">
+            <span class="card-icon">📱</span>
+            <h3>Quem usa celular/tablet ou Excel</h3>
+            <p>
+              Funciona tanto para quem prefere o <strong>novo Editor Visual</strong> (toque rápido em P, F e FJ no PC ou
+              Tablet offline) quanto para quem já organiza tudo em planilhas (<strong>Colar planilha</strong>).
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Vídeo promocional -->
+    <section class="section section-dark" id="video">
+      <div class="container video-grid">
+        <div class="phone-stage">
+          <div class="phone-bezel">
+            <div class="phone-notch" aria-hidden="true"></div>
+            <video
+              id="promo-video"
+              controls
+              playsinline
+              preload="metadata"
+              poster="./assets/promo-video-poster.jpg"
+            >
+              <source src="./assets/praxisbot-reels-promo-fim-de-ano-2026.mp4" type="video/mp4" />
+              Seu navegador não suporta a reprodução de vídeo HTML5.
+              <a href="./assets/praxisbot-reels-promo-fim-de-ano-2026.mp4">Baixe o vídeo aqui</a>.
+            </video>
+          </div>
+        </div>
+
+        <div class="video-copy">
+          <p class="eyebrow eyebrow-gold">VEJA EM 25 SEGUNDOS</p>
+          <h2>Conheça o PraxisBot por dentro</h2>
+          <p class="video-lead">
+            Assista ao vídeo oficial de apresentação e veja como o novo <strong>Editor Visual</strong> e o
+            <strong>PraxisBot Tablet</strong> aceleram o fechamento do seu diário sem complicação.
+          </p>
+
+          <ul class="check-list check-list-light">
+            <li><strong>Chamadas em segundos:</strong> lista alfabética automática, botões táteis <code>P</code>, <code>F</code>, <code>FJ</code> e códigos especiais, com datas previstas e destaque vermelho para datas já registradas.</li>
+            <li><strong>Aulas sem formatação chata:</strong> cartões individuais de Tema e Descrição (ou cole direto do Excel quando preferir).</li>
+            <li><strong>Hoje e Horário na tela inicial:</strong> abra o app já vendo as turmas do dia com atalhos diretos para <em>Chamada</em>, <em>Aula</em> e <em>Diário</em>.</li>
+            <li><strong>Guia inicial de primeiro uso:</strong> passo a passo rápido logo ao entrar (e pode ser pulado a qualquer momento).</li>
+          </ul>
+
+          <div class="video-actions">
+            <a
+              href="https://github.com/wcruzdasilva-boop/PraxisBot-Downloads/releases/download/v0.9.7/PraxisBot-Setup-0.9.7.exe"
+              class="btn btn-primary js-download-exe"
+            >
+              ⬇ Baixar para Windows
+            </a>
+            <a
+              href="./assets/praxisbot-reels-promo-fim-de-ano-2026.mp4"
+              download="PraxisBot-Promo-Fim-de-Ano-2026.mp4"
+              class="btn btn-outline-light"
+            >
+              Baixar vídeo para compartilhar
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Apresentação completa dos recursos + Banner horizontal -->
+    <section class="section section-muted" id="recursos">
+      <div class="container">
+        <div class="section-head">
+          <p class="eyebrow">APRESENTAÇÃO DO APLICATIVO</p>
+          <h2>Tudo o que você precisa para dominar o SIAEP em um só app</h2>
+          <p>
+            O PraxisBot é um aplicativo dedicado para Windows onde o gerenciador e o portal do SIAEP trabalham juntos,
+            com sincronização criptografada para o seu Tablet ou celular.
+          </p>
+        </div>
+
+        <div class="feature-banner">
+          <img
+            src="./assets/promo-fim-de-ano-banner.jpg"
+            alt="Ilustração do mascote PraxisBot com agenda, tablet e verificações de frequência"
+            loading="lazy"
+          />
+          <div class="feature-banner-overlay">
+            <span class="badge-emerald">VERSÃO ATUAL <span class="js-version-short">0.9.7</span></span>
+            <h3>Interface simplificada no padrão Tablet</h3>
+            <p>
+              Atualize Turmas, Horários, Estudantes e Aulas em um único clique no botão <strong>Atualizar dados</strong>,
+              com feriados estaduais e nacionais já cadastrados e virada automática de ano.
+            </p>
+          </div>
+        </div>
+
+        <div class="cards-grid cards-3 feature-cards">
+          <article class="card">
+            <span class="card-icon">📅</span>
+            <h3>Hoje e Horário</h3>
+            <p>
+              Calendário mensal integrado ao seu horário real. Veja quais aulas já foram registradas (destaque vermelho)
+              e abra a chamada ou o registro de aula em 1 clique.
+            </p>
+          </article>
+          <article class="card">
+            <span class="card-icon">✅</span>
+            <h3>Editor Visual + Colar Planilha</h3>
+            <p>
+              Marque frequências, cadastre aulas em cartões, escolha instrumentos avaliativos por chips e digite notas
+              avançando com <code>Enter</code>. Prefere planilha? Um clique alterna para <strong>Colar planilha</strong>.
+            </p>
+          </article>
+          <article class="card">
+            <span class="card-icon">📱</span>
+            <h3>PraxisBot Tablet Offline (PWA)</h3>
+            <p>
+              Leve suas turmas para a sala de aula sem depender de internet. Registre a chamada no tablet ou celular e
+              sincronize automaticamente com o PC por criptografia ponta-a-ponta (E2EE).
+            </p>
+          </article>
+          <article class="card">
+            <span class="card-icon">📚</span>
+            <h3>Diário Local e Boletins Offline</h3>
+            <p>
+              Consulte aulas, frequências, avaliações, médias bimestrais e anuais e exporte relatórios em CSV mesmo
+              quando o servidor do SIAEP estiver lento ou fora do ar.
+            </p>
+          </article>
+          <article class="card">
+            <span class="card-icon">🛡️</span>
+            <h3>Segurança e Controle Humano</h3>
+            <p>
+              Você sempre faz seu login normalmente no SIAEP (o app nunca toca no reCAPTCHA), confere cada linha no
+              <strong>Preview</strong> e decide quando iniciar. Datas já lançadas são puladas automaticamente.
+            </p>
+          </article>
+          <article class="card">
+            <span class="card-icon">✨</span>
+            <h3>Aulas por IA (Licença Anual)</h3>
+            <p>
+              Assinantes da licença anual contam com gerador de planos de aula via Google Gemini (acesso rápido ao
+              Google AI Studio e escolha entre múltiplos modelos Gemini).
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Promoção de Fim de Ano & Licença Anual -->
+    <section class="section section-light" id="promocao">
+      <div class="container">
+        <div class="section-head">
+          <p class="eyebrow">PROMOÇÃO ESPECIAL</p>
+          <h2 id="promo-section-title">Promoção de Fim de Ano — 30 dias grátis</h2>
+          <p id="promo-section-subtitle">
+            De <strong>02/12/2026 até 31/12/2026</strong>, todos os professores que baixarem e se cadastrarem no
+            PraxisBot ganham acesso liberado para fechar o ano letivo com tranquilidade.
+          </p>
+        </div>
+
+        <div class="pricing-grid">
+          <article class="plan-card plan-promo">
+            <div class="plan-top">
+              <span class="plan-badge badge-gold">02/12 a 31/12/2026</span>
+              <h3>Teste Promocional de Fim de Ano</h3>
+              <p class="plan-price"><strong>Grátis</strong> <span>até 31/12/2026</span></p>
+              <p class="plan-sub" id="promo-countdown-note">
+                Basta baixar o aplicativo para Windows e criar sua conta com seu e-mail.
+              </p>
+            </div>
+            <ul class="check-list">
+              <li><strong>Aulas, Frequência, Avaliações e Notas</strong> sem limite de turmas ou registros</li>
+              <li><strong>Sincronização completa</strong> com o SIAEP e consulta ao Diário local offline</li>
+              <li><strong>PraxisBot Tablet</strong> incluído para usar na sala de aula</li>
+              <li><strong>Guia inicial de primeiro uso</strong> (pode ser pulado a qualquer momento)</li>
+              <li class="is-excluded"><strong>Exceção:</strong> geração de aulas por IA não incluída na promoção (exclusiva da licença anual)</li>
+            </ul>
+            <a
+              href="https://github.com/wcruzdasilva-boop/PraxisBot-Downloads/releases/download/v0.9.7/PraxisBot-Setup-0.9.7.exe"
+              class="btn btn-primary btn-block js-download-exe"
+            >
+              ⬇ Baixar agora e testar grátis
+            </a>
+          </article>
+
+          <article class="plan-card plan-annual">
+            <div class="plan-top">
+              <span class="plan-badge badge-emerald">12 MESES COMPLETOS</span>
+              <h3>Licença Anual PraxisBot</h3>
+              <p class="plan-price"><strong>Acesso total</strong> <span>por 1 ano</span></p>
+              <p class="plan-sub">
+                Ideal para continuar usando em todo o ano letivo de 2027 sem limites e com IA liberada.
+              </p>
+            </div>
+            <ul class="check-list">
+              <li><strong>12 meses sem limites</strong> em todas as operações no SIAEP</li>
+              <li><strong>Geração de aulas por IA (Gemini)</strong> liberada no PC e no Tablet</li>
+              <li><strong>Até 2 computadores</strong> vinculados na mesma conta</li>
+              <li><strong>PraxisBot Tablet ilimitado</strong> sem descontar cota de dispositivos</li>
+              <li><strong>Pagamento via Pix</strong> com ativação por e-mail em até 24 horas</li>
+            </ul>
+            <a
+              href="https://mpago.la/13Zo6Gi"
+              target="_blank"
+              rel="noopener"
+              class="btn btn-secondary btn-block"
+            >
+              Adquirir licença anual (Pix)
+            </a>
+            <p class="plan-footnote">
+              *Quem já possui licença anual ativa não é afetado pela promoção e segue com todos os recursos (incluindo IA) normalmente.
+            </p>
+          </article>
+        </div>
+
+        <!-- Galeria das artes oficiais para compartilhar -->
+        <div class="share-pack">
+          <div class="share-pack-copy">
+            <p class="eyebrow">AJUDE OUTROS COLEGAS DA ESCOLA</p>
+            <h3>Compartilhe nos grupos de professores</h3>
+            <p>
+              Conhece colegas na escola fechando o SIAEP no fim do ano? Baixe a arte oficial ou compartilhe o link desta página no WhatsApp.
+            </p>
+          </div>
+          <div class="share-pack-actions">
+            <a
+              href="./assets/promo-fim-de-ano-2026.jpg"
+              download="PraxisBot-Promocao-Fim-de-Ano-2026.jpg"
+              class="btn btn-secondary"
+            >
+              ⬇ Baixar arte quadrada
+            </a>
+            <a
+              href="#"
+              target="_blank"
+              rel="noopener"
+              class="btn btn-whatsapp js-share-whatsapp-generic"
+            >
+              Compartilhar no WhatsApp
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Como instalar e começar -->
+    <section class="section section-muted" id="instalar">
+      <div class="container">
+        <div class="section-head">
+          <p class="eyebrow">PASSO A PASSO</p>
+          <h2>Comece a usar em menos de 3 minutos</h2>
+        </div>
+
+        <div class="steps-grid">
+          <article class="step-card">
+            <span class="step-num">1</span>
+            <h3>Baixe e instale no Windows</h3>
+            <p>
+              Clique em <strong>Baixar PraxisBot para Windows</strong> e abra o instalador
+              (<code>PraxisBot-Setup.exe</code>). Não exige senha de administrador.
+            </p>
+          </article>
+          <article class="step-card">
+            <span class="step-num">2</span>
+            <h3>Crie sua conta gratuita</h3>
+            <p>
+              Ao abrir o app, clique em <em>Primeiro acesso</em>, informe seu e-mail para receber o código de 6 dígitos
+              e crie sua senha. Sua promoção de fim de ano ativa automaticamente.
+            </p>
+          </article>
+          <article class="step-card">
+            <span class="step-num">3</span>
+            <h3>Sincronize e lance no SIAEP</h3>
+            <p>
+              Clique em <strong>Abrir SIAEP</strong>, faça seu login normalmente e clique em
+              <strong>Atualizar dados</strong>. Suas turmas, horários e estudantes ficam prontos na hora!
+            </p>
+          </article>
+        </div>
+
+        <details class="smartscreen-box">
+          <summary>Apareceu uma tela azul do Windows (“O Windows protegeu o computador”)? Veja como prosseguir</summary>
+          <p>
+            Como o PraxisBot é um aplicativo independente e ainda não utiliza certificado pago de assinatura comercial, o
+            <strong>Windows Defender SmartScreen</strong> pode exibir um aviso na primeira instalação.
+            Para continuar com segurança, basta clicar em <strong>“Mais informações”</strong> e depois em
+            <strong>“Executar assim mesmo”</strong>.
+          </p>
+        </details>
+
+        <div class="final-cta">
+          <div>
+            <h2>Pronto para ganhar tempo no fechamento do SIAEP?</h2>
+            <p>Baixe agora o PraxisBot para Windows ou abra o aplicativo companheiro no seu Tablet.</p>
+          </div>
+          <div class="final-cta-actions">
+            <a
+              href="https://github.com/wcruzdasilva-boop/PraxisBot-Downloads/releases/download/v0.9.7/PraxisBot-Setup-0.9.7.exe"
+              class="btn btn-primary btn-lg js-download-exe"
+            >
+              ⬇ Baixar para Windows
+            </a>
+            <a
+              href="https://wcruzdasilva-boop.github.io/PraxisBot-Tablet/"
+              target="_blank"
+              rel="noopener"
+              class="btn btn-outline-light btn-lg"
+            >
+              📱 Abrir PraxisBot Tablet
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <img src="./assets/icon.png" alt="" width="34" height="34" />
+        <div>
+          <strong>PraxisBot</strong>
+          <p>Ferramenta independente de produtividade para professores da Rede Estadual do Maranhão (SIAEP). Não possui vínculo institucional com a SEDUC-MA.</p>
+        </div>
+      </div>
+      <div class="footer-links">
+        <a href="https://github.com/wcruzdasilva-boop/PraxisBot-Downloads/releases" target="_blank" rel="noopener">Todas as versões</a>
+        <a href="https://wcruzdasilva-boop.github.io/PraxisBot-Tablet/" target="_blank" rel="noopener">PraxisBot Tablet</a>
+        <a href="mailto:praxis.gestar@gmail.com">Suporte: praxis.gestar@gmail.com</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="./app.js"></script>
+</body>
+</html>
