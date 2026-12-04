@@ -80,7 +80,7 @@
         });
       }
     } catch (_) {
-      // Mantém o link estático de fallback (v0.9.7) caso a API esteja indisponível.
+      // Mantém o link estático de fallback (v0.9.8) caso a API esteja indisponível.
     }
   }
 
