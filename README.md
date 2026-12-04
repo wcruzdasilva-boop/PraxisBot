@@ -4,4 +4,4 @@ Página de apresentação e download oficial do **PraxisBot** para professores d
 
 - **Site:** https://wcruzdasilva-boop.github.io/PraxisBot/
 - **PraxisBot Tablet:** https://wcruzdasilva-boop.github.io/PraxisBot-Tablet/
-- **Build:** `0aa2d0ae4893`
+- **Build:** `ecfb98d38880`
